@@ -3,6 +3,7 @@
 topydo is a todo list application that uses the [todo.txt](https://github.com/ginatrapani/todo.txt-cli/wiki/The-Todo.txt-Format) format. Access your todo list anywhere on the command line with its command line interface (CLI).
 
 * [[About topydo]]
+* [[Feature list]]
 * [[How to install]]
 * [[How to use]]
 
