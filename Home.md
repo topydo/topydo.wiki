@@ -1,0 +1,28 @@
+# topydo
+
+topydo is a todo list application that uses the [todo.txt][1] format. Access your todo list anywhere on the command line with its command line interface (CLI).
+
+## Subcommands
+
+topydo supports the following subcommands:
+
+* [add|add (subcommand)]
+* [append|append (subcommand)]
+* [del|del (subcommand)]
+* [dep|dep (subcommand)]
+* [depri|depri (subcommand)]
+* [do|do (subcommand)]
+* [ls|ls (subcommand)]
+* [lscon|lscon (subcommand)]
+* [lsprj|lsprj (subcommand)]
+* [postpone|postpone (subcommand)]
+* [pri|pri (subcommand)]
+* [sort|sort (subcommand)]
+* [tag|tag (subcommand)]
+
+## Misc
+
+* [Recurrence]
+* [Relative dates]
+
+[1] https://github.com/ginatrapani/todo.txt-cli/wiki/The-Todo.txt-Format
