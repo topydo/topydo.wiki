@@ -6,4 +6,4 @@ The format is as follows: a number suffixed by `d`, `w`, `m` or `y` (days, weeks
 
 Once this task is completed, a new task will be created one week from now when using the [[do|do (subcommand)]] subcommand.
 
-By default, it will use the completion date to determine the next occurrence. Using 'strict' recurrence, the new occurrence will be based on the due date that was set for that date. Strict recurrence is used when the -s flag is given to the do subcommand.
+By default, it will use the completion date to determine the next occurrence. Using 'strict' recurrence, the new occurrence will be based on the due date that was set for that date. Strict recurrence is used when the `-s` flag is given to the do subcommand.
