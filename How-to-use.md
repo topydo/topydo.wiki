@@ -26,6 +26,7 @@ The following values are supported:
   * `highlight_projects_contexts`: Boolean (default: `1`). Whether project and context names should have a different color in the output.
 
 * Section `[ls]`
+  * `indent`: Integer (default: `0`). Print the items with an indent of the given amount of spaces.
   * `list_limit`: Integer (default: `-1`). The number of todo items that is printed by the `ls` subcommand. A negative value disables this limit.
 
 * Section `[tags]`
