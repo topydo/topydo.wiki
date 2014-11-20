@@ -37,3 +37,4 @@ The following values are supported:
 * Section `[sort]`
   * `sort_string`: String (default: `desc:importance,due,desc:priority`). The default sort string to use by the [[ls|ls (subcommand)]] and [[sort|sort (subcommand)]] subcommands.
   * `ignore_weekends`: Boolean (default: `1`). When calculating importance, ignore the days of the weekend.
+  * `keep_sorted`: Boolean (default: `0`). Automatically sort the file after an operation, such as setting the priority or completing a todo item.
