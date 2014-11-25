@@ -6,6 +6,7 @@ topydo is a todo list application that uses the [todo.txt](https://github.com/gi
 * [[Feature list]]
 * [[How to install]]
 * [[How to use]]
+* [[Configuration]]
 
 ## Subcommands
 
