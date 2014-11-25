@@ -1,4 +1,4 @@
-You can install Topydo as any other Python package, by executing the following steps:
+You can install topydo as any other Python package, by executing the following steps:
 
 `python setup.py build`
 `python setup.py install`
@@ -13,7 +13,7 @@ Also add $PREFIX/bin to your $PATH, such that the `topydo` command works.
 Configuration
 -------------
 
-You can configure Topydo by adding a .topydo file in your home directory. An
+You can configure topydo by adding a .topydo file in your home directory. An
 example configuration file can be found in the bin directory.
 
 Once installed, you can run `topydo`.
