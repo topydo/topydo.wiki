@@ -9,9 +9,8 @@ By default, `topydo` uses the todo.txt file in your current directory, unless th
 
 topydo's main command accepts the following flags:
 
-* `-c`: Specify an alternative configuration file. Settings in this file overrides all other configuration files (e.g. in the home directory or the current directory).
+* `-c`: Specify an alternative [[configuration]] file. Settings in this file overrides all other configuration files (e.g. in the home directory or the current directory).
 * `-d`: Specify an archive file (usually called done.txt) to write completed todo items to.
 * `-h`: Print a help message.
 * `-t`: Specify an alternative todo.txt file to operate on. This overrides any file location specified in the configuration.
 * `-v`: Prints the version and exits.
-
