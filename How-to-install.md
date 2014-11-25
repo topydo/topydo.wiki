@@ -16,4 +16,6 @@ Configuration
 You can configure topydo by adding a .topydo file in your home directory. An
 example configuration file can be found in the bin directory.
 
+The [[configuration]] page explains all the configuration items.
+
 Once installed, you can run `topydo`.
