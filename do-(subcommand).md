@@ -4,7 +4,7 @@ Synopsis:
 
     do [--date] [--force] [--strict] <NUMBER>
 
-In case the todo has [[dependencies|dep (subcommand]], a question is asked whether the subitems should
+In case the todo has [[dependencies|dep (subcommand)]], a question is asked whether the subitems should
 be marked as completed as well. When `--force` is given, no interaction is
 required and the subitems are not marked completed.
 
