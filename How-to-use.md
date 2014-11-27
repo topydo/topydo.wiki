@@ -5,7 +5,7 @@ Each subcommand also responds to the `help` keyword which shows a brief help tex
 
 By default, `topydo` uses the todo.txt file in your current directory, unless this is overridden in your configuration or with the `-t` flag. Likewise for completed todo items, they are written to done.txt (or specified with the `-d` flag.
 
-### Comand line parameters
+### Command line parameters
 
 topydo's main command accepts the following flags:
 
