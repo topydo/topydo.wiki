@@ -30,5 +30,5 @@ You can add this relation with either:
 Relations to other subcommands
 ------------------------------
 
-* `do`: When completing a parent item, the `do` subcommand will ask whether the child items should be marked as complete as well at the same time. When completing a child item, and it was the last incomplete child item of its parent, `do` will show that the parent item is active now.
-* `ls`: By default, `ls` hides parent todo items that have child items that have not yet been completed.
+* [[do|do (subcommand)]]: When completing a parent item, the `do` subcommand will ask whether the child items should be marked as complete as well at the same time. When completing a child item, and it was the last incomplete child item of its parent, `do` will show that the parent item is active now.
+* [[ls|ls (subcommand)]]: By default, `ls` hides parent todo items that have child items that have not yet been completed.
