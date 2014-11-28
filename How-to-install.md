@@ -10,6 +10,11 @@ This will install in the global Python site directory. If you don't have write p
 Make sure to add $PREFIX/lib/python2.7/site_packages to the `PYTHONPATH` environment variable.
 Also add $PREFIX/bin to your $PATH, such that the `topydo` command works.
 
+Optionally, you can alias `topydo` to something shorter in your .bashrc or .zshrc file:
+
+    alias t="topydo"
+    alias tx="t ls -x"
+
 Configuration
 -------------
 
