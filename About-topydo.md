@@ -28,3 +28,12 @@ In order to achieve the long term vision of a perfect todo list, I need a solid
 foundation in a solid language. Hence the rewrite in Python, sprinkeled with
 unit tests.
 
+### Why Python 2?
+
+You may wonder why a new project chose Python 2 over Python 3. I wrote topydo
+mainly for myself, and it is supposed to be run in a corporate environment
+where only Python 2 is available.
+
+Once Python 3 becomes available in that environment, I will likely port topydo
+to Python 3. It should be fairly straight-forward since topydo has no exciting
+dependencies on other software.
