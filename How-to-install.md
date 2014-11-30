@@ -1,14 +1,6 @@
-You can install topydo as any other Python package, by executing the following steps:
+You can simply install topydo with a single command:
 
-`python setup.py build`
-`python setup.py install`
-
-This will install in the global Python site directory. If you don't have write permissions, you can install it in a custom prefix:
-
-`python setup.py install --prefix=$HOME/usr`
-
-Make sure to add $PREFIX/lib/python2.7/site_packages to the `PYTHONPATH` environment variable.
-Also add $PREFIX/bin to your $PATH, such that the `topydo` command works.
+    pip install topydo
 
 Optionally, you can alias `topydo` to something shorter in your .bashrc or .zshrc file:
 
