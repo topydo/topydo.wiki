@@ -1,11 +1,13 @@
 Lists all relevant todo items:
 
 Synopsis:
+
     ls [-x] [-s <sort_expression>] [expression]
 
 When an expression is given, only the todo items matching that expression are shown.
 
 `-s` : Sort the list according to a sort expression. Defaults to the expression in the [[configuration]].
+
 `-x` : Show all todos (i.e. do not filter on dependencies or relevance).
 
 Relevance
