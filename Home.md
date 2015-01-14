@@ -28,5 +28,7 @@ topydo supports the following subcommands:
 
 ## Misc
 
+* [[Importance]]
 * [[Recurrence]]
 * [[Relative dates]]
+* [[Sort expressions]]
