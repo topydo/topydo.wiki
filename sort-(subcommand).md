@@ -8,4 +8,4 @@ If no expression is given, then the relevant expression is chosen from the confi
 
     desc:importance,due,desc:priority
 
-See for more info [[Sorting and Importance]].
+See also: [[Sort expressions]] and [[Importance]].
