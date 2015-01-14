@@ -27,6 +27,6 @@ The following values are supported:
   * `tag_star`: String (default: `star`). The tag to use to 'star' todo items. Starring is used to give more weight to an item when calculating an item's importance.
 
 * Section `[sort]`
-  * `sort_string`: String (default: `desc:importance,due,desc:priority`). The default sort string to use by the [[ls|ls (subcommand)]] and [[sort|sort (subcommand)]] subcommands.
-  * `ignore_weekends`: Boolean (default: `1`). When calculating importance, ignore the days of the weekend.
+  * `sort_string`: String (default: `desc:importance,due,desc:priority`). The default [[sort expression|sort expressions]] to use by the [[ls|ls (subcommand)]] and [[sort|sort (subcommand)]] subcommands.
+  * `ignore_weekends`: Boolean (default: `1`). When calculating [[importance]], ignore the days of the weekend.
   * `keep_sorted`: Boolean (default: `0`). Automatically sort the file after an operation, such as setting the priority or completing a todo item.
