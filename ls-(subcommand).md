@@ -15,6 +15,6 @@ Relevance
 
 A todo item is considered relevant when:
 
-* it has not been completed yet;
-* the start date (if present) has passed;
+* it has not been completed yet; and
+* the start date (if present) has passed; and
 * there are no subitems that need to be completed.
