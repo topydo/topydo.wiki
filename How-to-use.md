@@ -15,7 +15,7 @@ Each todo item is assigned a identifier, by default this is the **line number** 
 Note that line numbers are volatile, marking items as complete, or sorting the todo.txt file changes the order and thus the identifier of each todo.txt item is the next invocation of topydo. For this reason, topydo (version 0.2 and newer) can be configured to generate 3 or 4 character codes that uniquely identify a task. You can enable this with setting the `identifiers` setting in the configuration file:
 
     [topydo]
-    ; identifiers = numbers ; default
+    ; identifiers = linenumber ; default
     identifiers = text
 
 With [[ls|ls (subcommand)]] you can see the text codes for each item. These codes are not prone to sorting or shifting items, they only change when the todo text changes (which is less common). Note that you can no longer identify items by their line number anymore with this setting enabled.
