@@ -16,6 +16,7 @@ The following values are supported:
   * `archive_filename`: String (default: `done.txt`). The path where to write completed todo items to. May be relative to the current working directory or an absolute path.
   * `colors`: Boolean (default: `1`). Whether topydo should use colors in its output.
   * `highlight_projects_contexts`: Boolean (default: `1`). Whether project and context names should have a different color in the output.
+  * `identifiers`: String (default: `linenumber`). How todo items are identified, using line numbers (`linenumber`) or alphanumeric codes (`text`). See [[How to use]] for more info.
 
 * Section `[ls]`
   * `indent`: Integer (default: `0`). Print the items with an indent of the given amount of spaces.
@@ -30,3 +31,6 @@ The following values are supported:
   * `sort_string`: String (default: `desc:importance,due,desc:priority`). The default [[sort expression|sort expressions]] to use by the [[ls|ls (subcommand)]] and [[sort|sort (subcommand)]] subcommands.
   * `ignore_weekends`: Boolean (default: `1`). When calculating [[importance]], ignore the days of the weekend.
   * `keep_sorted`: Boolean (default: `0`). Automatically sort the file after an operation, such as setting the priority or completing a todo item.
+
+* Section `[dep]`
+  * `append_parent_projects`: Boolean (default: `0`). When adding a new child todo item (a dependency of another todo item), automatically append the project names of the parent item to the child.
