@@ -12,9 +12,15 @@ Each todo item is assigned a identifier, by default this is the **line number** 
 
 `topydo do 3`
 
-Note that line numbers are volatile, marking items as complete, or sorting the todo.txt file changes the order and thus the identifier of each todo.txt item is the next invocation of topydo. In a future version of topydo (master branch), more robust identifiers can be used.
+Note that line numbers are volatile, marking items as complete, or sorting the todo.txt file changes the order and thus the identifier of each todo.txt item is the next invocation of topydo. For this reason, topydo (version 0.2 and newer) can be configured to generate 3 or 4 character codes that uniquely identify a task. You can enable this with setting the `identifiers` setting in the configuration file:
 
-Besides line numbers, items can also be identified with a **regular expression**. This only works when the expression leads to a single todo item, ambiguous expressions won't work (and obviously, expressions with no match neither work).
+    [topydo]
+    ; identifiers = numbers ; default
+    identifiers = text
+
+With [[ls|ls (subcommand)]] you can see the text codes for each item. These codes are not prone to sorting or shifting items, they only change when the todo text changes (which is less common). Note that you can no longer identify items by their line number anymore with this setting enabled.
+
+Besides line numbers and text codes, items can also be identified with a **regular expression**. This only works when the expression leads to a single todo item, ambiguous expressions won't work (and obviously, expressions with no match neither work).
 
 So to complete a task with _taxes_:
 
