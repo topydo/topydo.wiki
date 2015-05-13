@@ -1,7 +1,3 @@
-Note: Functionality described below refers to version **0.3** (not yet released) and above
-***
-
-
 The `edit` subcommand launches a text editor to edit todos.
 
 Synopsis:
