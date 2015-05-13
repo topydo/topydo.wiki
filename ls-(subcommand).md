@@ -18,3 +18,29 @@ A todo item is considered relevant when:
 * it has not been completed yet; and
 * the start date (if present) has passed; and
 * there are no subitems that need to be completed.
+
+Filtering on numeric or date tags
+---------------------------------
+
+For numeric or date tags it's possible to use various comparison operators to refine the results. Moreover, for date tags it's possible to use [[relative dates]]. For example, to show only those todo items that are due today, enter:
+
+    topydo ls due:=today
+
+However, `=` is the default operator and you can write `topydo ls due:today` as well.
+
+Another example is to show all overdue todo items:
+
+    topydo ls due:<today
+
+Of course it's also possible to use absolute dates as well:
+
+    topydo ls due:<=2015-12-31
+
+topydo understands the following operators:
+
+* `=` - Equals (default)
+* `!` - Not equals
+* `<` - Less than
+* `<=` - Less than or equals to
+* `>` - Greater than
+* `>=` - Greater than or equals to
