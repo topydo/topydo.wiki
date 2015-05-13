@@ -19,6 +19,7 @@ topydo supports the following subcommands:
 * [[depri|depri (subcommand)]]
 * [[do|do (subcommand)]]
 * [[edit|edit (subcommand)]]
+* [[ical|ical (subcommand)]]
 * [[ls|ls (subcommand)]]
 * [[lscon|lscon (subcommand)]]
 * [[lsprj|lsprj (subcommand)]]
