@@ -7,5 +7,6 @@ topydo contains a number of features that are lacking in the original [todo.txt]
 * Easily **[[postpone|postpone (subcommand)]]** todo items;
 * Add, modify and remove **[[tags|tag (subcommand)]]** in todo items;
 * Identify a todo item not only by its number, but also by a **regular expression**;
+* Usage of **[[relative dates]]** when adding or listing todo items;
 
 Your todo.txt file is still **compatible** with other todo.txt tools, and is **self-contained**; all information to make these features work is stored along with the todo items themselves by using tags.
