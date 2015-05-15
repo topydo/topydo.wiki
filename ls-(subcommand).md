@@ -45,4 +45,4 @@ topydo understands the following operators:
 * `>` - Greater than
 * `>=` - Greater than or equals to
 
-When using a shell (which is typically the case), please note that `!`, `<` and `>` have a special meaning (history expansion and redirections). Therefore you should put the arguments between single quotes (as shown above), or escape it: '\!`, `\<` and `\>`.
+When using a shell (which is typically the case), please note that `!`, `<` and `>` have a special meaning (history expansion and redirections). Therefore you should put the arguments between single quotes (as shown above), or escape it: `\!`, `\<` and `\>`.
