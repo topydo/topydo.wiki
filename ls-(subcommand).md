@@ -30,11 +30,11 @@ However, `=` is the default operator and you can write `topydo ls due:today` as 
 
 Another example is to show all overdue todo items:
 
-    topydo ls due:<today
+    topydo ls 'due:<today'
 
 Of course it's also possible to use absolute dates as well:
 
-    topydo ls due:<=2015-12-31
+    topydo ls 'due:<=2015-12-31'
 
 topydo understands the following operators:
 
@@ -44,3 +44,5 @@ topydo understands the following operators:
 * `<=` - Less than or equals to
 * `>` - Greater than
 * `>=` - Greater than or equals to
+
+When using a shell (which is typically the case), please note that `<` and `>` have a special meaning, being redirections. Therefore you should put the arguments between single quotes (as shown above), or escape it: `\<` and `\>`.
