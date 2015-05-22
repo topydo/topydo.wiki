@@ -34,3 +34,4 @@ The following values are supported:
 
 * Section `[dep]`
   * `append_parent_projects`: Boolean (default: `0`). When adding a new child todo item (a dependency of another todo item), automatically append the project names of the parent item to the child.
+  * `append_parent_contexts`: Boolean (default: `0`). Similar to the option above, except for contexts.
