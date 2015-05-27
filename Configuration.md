@@ -14,7 +14,7 @@ The following values are supported:
   * `default_action`: String (default: `ls`). The default subcommand that `topydo` executes when no subcommand was given.
   * `filename`: String (default: `todo.txt`). The path of the todo.txt file to use. May be relative to the current working directory or an absolute path.
   * `archive_filename`: String (default: `done.txt`). The path where to write completed todo items to. May be relative to the current working directory or an absolute path.
-  * `colors`: Boolean (default: `1`). Whether topydo should use colors in its output.
+  * `colors`: Boolean (default: `1`). Whether topydo should use colors in its output. Having this enabled may cause corrupted output on Windows systems ([issue #32](https://github.com/bram85/topydo/issues/32)).
   * `highlight_projects_contexts`: Boolean (default: `1`). Whether project and context names should have a different color in the output.
   * `identifiers`: String (default: `linenumber`). How todo items are identified, using line numbers (`linenumber`) or alphanumeric codes (`text`). See [[How to use]] for more info.
 
