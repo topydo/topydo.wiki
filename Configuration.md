@@ -4,6 +4,7 @@ topydo can be configured with one or more ini-style configuration files. topydo 
 * $HOME/.topydo
 * .topydo (in current working directory)
 * topydo.conf (in current working directory)
+* topydo.ini (in current working directory) (for improved Windows support)
 * A configuration file passed with the `-c` flag
 
 Values in later configuration files override values configured higher in this list.
