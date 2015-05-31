@@ -1,4 +1,4 @@
-While the todo.txt file itself only contains absolute dates, you can use relative dates when adding new todo items. The subcommands [[add|add (subcommand)]], [[ls|ls (subcommand)]] and the [[postpone|postpone (subcommand)]] understand relative dates, and will substitute those with an absolute date.
+While the todo.txt file itself only contains absolute dates, you can use relative dates when adding new todo items. The subcommands [[add|add (subcommand)]], [[ls|ls (subcommand)]] and the [[postpone|postpone (subcommand)]] understand relative dates, and will substitute those with an absolute date in YYYY-MM-DD format.
 
 There are three categories of relative dates that topydo understands:
 
@@ -19,4 +19,4 @@ For example, to add a todo item that is to be done this Friday, you can enter th
 
 In your todo.txt file you'll see `fri` replaced by the absolute date of upcoming Friday. Note that when you'd enter such item on a Friday, then the date of Friday next week is used.
 
-Note, however, that the last two categories of relative dates do not apply to specifying [[recurrence]] patterns using the `rec` tag.
+The last two categories of relative dates do not apply to specifying [[recurrence]] patterns using the `rec` tag.
