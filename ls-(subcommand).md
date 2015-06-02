@@ -2,9 +2,11 @@ Lists all relevant todo items:
 
 Synopsis:
 
-    ls [-x] [-s <sort_expression>] [expression]
+    ls [-x] [-s <sort_expression>] [-f <format>] [expression]
 
 When an expression is given, only the todo items matching that expression are shown.
+
+`-f` : Output format (default: `text`). See section _Output format_ below.
 
 `-s` : Sort the list according to a sort expression. Defaults to the expression in the [[configuration]].
 
@@ -46,3 +48,12 @@ topydo understands the following operators:
 * `>=` - Greater than or equals to
 
 When using a shell (which is typically the case), please note that `!`, `<` and `>` have a special meaning (history expansion and redirections). Therefore you should put the arguments between single quotes (as shown above), or escape them: `\!`, `\<` and `\>`.
+
+Output format
+-------------
+
+`ls` supports three different output formats, using the `-f` flag:
+
+* **text** - The default plain text format, possibly with colors and indenting.
+* **ical** - Output the selected todo items as an iCalendar file (RFC 2445). This is not supported with Python 3.2.
+* **json** - Output the selected todo items as a JSON file (Javascript Object Notation)
