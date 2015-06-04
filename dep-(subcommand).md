@@ -2,11 +2,11 @@ The `dep` subcommand handles dependencies between tasks.
 
 Synopsis:
 
-  dep <add|rm> <NUMBER> [to] <NUMBER>
-  dep add <NUMBER> <before|partof|after> <NUMBER>
-  dep ls <NUMBER> to
-  dep ls to <NUMBER>
-  dep clean
+    dep <add|rm> <NUMBER> [to] <NUMBER>
+    dep add <NUMBER> <before|partof|after> <NUMBER>
+    dep ls <NUMBER> to
+    dep ls to <NUMBER>
+    dep clean
 
 * `add`: Adds a dependency between two todo items.
 * `rm`: Removes a dependency between two todo items. Stale dependency tags will be cleaned up.
