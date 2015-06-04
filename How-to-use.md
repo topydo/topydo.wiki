@@ -1,4 +1,4 @@
-The `topydo` command has a number of subcommands to operate on your todo.txt file. The subcommands are explained in more detail on this wiki. The most comman subcommands are `add` and `do`.
+The `topydo` command has a number of subcommands to operate on your todo.txt file. The subcommands are explained in more detail on this wiki. The most common subcommands are `add` and `do`.
 
 Each subcommand also responds to the `help` keyword which shows a brief help text:
 
