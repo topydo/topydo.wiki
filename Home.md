@@ -19,12 +19,13 @@ topydo supports the following subcommands:
 * [[depri|depri (subcommand)]]
 * [[do|do (subcommand)]]
 * [[edit|edit (subcommand)]]
-* [[ical|ical (subcommand)]]
+* help
 * [[ls|ls (subcommand)]]
 * [[lscon|lscon (subcommand)]]
 * [[lsprj|lsprj (subcommand)]]
 * [[postpone|postpone (subcommand)]]
 * [[pri|pri (subcommand)]]
+* [[prompt|Prompt mode]]
 * [[sort|sort (subcommand)]]
 * [[tag|tag (subcommand)]]
 
