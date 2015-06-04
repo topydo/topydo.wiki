@@ -30,6 +30,7 @@ topydo supports the following subcommands:
 
 ## Misc
 
+* [[Colors]]
 * [[Importance]]
 * [[Recurrence]]
 * [[Relative dates]]
