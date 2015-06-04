@@ -16,7 +16,6 @@ The following values are supported:
   * `filename`: String (default: `todo.txt`). The path of the todo.txt file to use. May be relative to the current working directory or an absolute path.
   * `archive_filename`: String (default: `done.txt`). The path where to write completed todo items to. May be relative to the current working directory or an absolute path.
   * `colors`: Boolean (default: `1`). Whether topydo should use colors in its output. Having this enabled may cause corrupted output on Windows systems ([issue #32](https://github.com/bram85/topydo/issues/32)).
-  * `highlight_projects_contexts`: Boolean (default: `1`). Whether project and context names should have a different color in the output.
   * `identifiers`: String (default: `linenumber`). How todo items are identified, using line numbers (`linenumber`) or alphanumeric codes (`text`). See [[How to use]] for more info.
 
 * Section `[ls]`
@@ -36,3 +35,13 @@ The following values are supported:
 * Section `[dep]`
   * `append_parent_projects`: Boolean (default: `0`). When adding a new child todo item (a dependency of another todo item), automatically append the project names of the parent item to the child.
   * `append_parent_contexts`: Boolean (default: `0`). Similar to the option above, except for contexts.
+
+* Section `[colorscheme]`
+
+See for more information the [[Colors]] page for more information about colors.
+
+  * `priority_colors`: String (default: `A:cyan,B:yellow,C:blue`). A comma-separated list of `priority:color` combinations, specifying a color for each priority.
+  * `project_color`: String / Integer (default: `red`). Specifies the color of projects.
+  * `context_color`: String / Integer (default: `magenta`). Specifies the color of contexts.
+  * `metadata_color`: String / Integer (default: `green`). Specifies the color of tags and their values.
+  * `link_color`: String / Integer (default: `cyan`). Specifies the color of URLs appearing in todo items (does not affect URLs appearing as tag values).
