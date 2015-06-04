@@ -8,11 +8,11 @@ By default, `topydo` uses the todo.txt file in your current directory, unless th
 
 ### Todo identifiers
 
-Each todo item is assigned a identifier, by default this is the **line number** on which the item appears in the todo.txt file. These numbers are printed with the `ls` subcommand, and you can use these numbers to operate on a todo item. For example, to mark a todo item 3 as completed, simply type:
+Each todo item is assigned an identifier, by default this is the **line number** on which the item appears in the todo.txt file. These numbers are printed with the `ls` subcommand, and you can use these numbers to operate on a todo item. For example, to mark todo item 3 as completed, simply type:
 
 `topydo do 3`
 
-Note that line numbers are volatile, marking items as complete, or sorting the todo.txt file changes the order and thus the identifier of each todo.txt item is the next invocation of topydo. For this reason, topydo (version 0.2 and newer) can be configured to generate 3 or 4 character codes that uniquely identify a task. You can enable this with setting the `identifiers` setting in the configuration file:
+Note that line numbers are volatile, marking items as complete, or sorting the todo.txt file changes the order and thus the identifier of each todo.txt item in the next invocation of topydo. For this reason, topydo can be configured to generate 3 or 4 character codes that uniquely identify a todo item. You can enable this with setting the `identifiers` setting in the [[configuration]] file:
 
     [topydo]
     ; identifiers = linenumber ; default
@@ -20,7 +20,7 @@ Note that line numbers are volatile, marking items as complete, or sorting the t
 
 With [[ls|ls (subcommand)]] you can see the text codes for each item. These codes are not prone to sorting or shifting items, they only change when the todo text changes (which is less common). Note that you can no longer identify items by their line number anymore with this setting enabled.
 
-Besides line numbers and text codes, items can also be identified with a **regular expression**. This only works when the expression leads to a single todo item, ambiguous expressions won't work (and obviously, expressions with no match neither work).
+Besides line numbers and text codes, items can also be identified with a **regular expression**. This only works when the expression leads to a unique todo item, ambiguous expressions won't work (and obviously, expressions with no match work neither).
 
 So to complete a task with _taxes_:
 
@@ -36,4 +36,4 @@ topydo's main command accepts the following flags:
 * `-d`: Specify an archive file (usually called done.txt) to write completed todo items to.
 * `-h`: Print a help message.
 * `-t`: Specify an alternative todo.txt file to operate on. This overrides any file location specified in the configuration.
-* `-v`: Prints the version and exits.
+* `-v`: Prints the version/license and exits.
