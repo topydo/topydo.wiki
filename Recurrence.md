@@ -1,4 +1,4 @@
-By adding a `rec` tag to your item, you can automatically create a new instance of it, due for the specified amount of time.
+By adding a `rec` tag to your item, you can automatically create a new instance of it upon completion, due for the specified amount of time.
 
 The tag value's format is as follows: a number suffixed by `d`, `w`, `m` or `y` (days, weeks, months, years respectively). For example, to create a weekly recurring item:
 
