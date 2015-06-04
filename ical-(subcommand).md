@@ -1,3 +1,5 @@
+**WARNING:** Deprecated subcommand, please use `ls -f ical` instead.
+
 Prints the todo list as an iCalendar file.
 
 Synopsis:
