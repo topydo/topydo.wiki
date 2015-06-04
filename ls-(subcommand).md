@@ -54,6 +54,6 @@ Output format
 
 `ls` supports three different output formats, using the `-f` flag:
 
-* **text** - The default plain text format, possibly with colors and indenting.
+* **text** - The default plain text format, possibly with [[colors]] and indenting.
 * **ical** - Output the selected todo items as an iCalendar file (RFC 2445). This is not supported with Python 3.2.
 * **json** - Output the selected todo items as a JSON file (Javascript Object Notation)
