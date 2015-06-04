@@ -23,3 +23,11 @@ A color can be specified in two ways:
   [colorscheme]
   project_color = 166
   ```
+
+You can also leave the color empty, that particular item will be colored according to its surrounding text (usually determined by the item's priority). If you leave `priority_colors` empty, todo items will have a neutral color.
+
+```ini
+[colorscheme]
+; Do not highlight projects and contexts
+project_color =
+context_color =
