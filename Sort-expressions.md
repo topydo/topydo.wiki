@@ -4,6 +4,7 @@ The expression is a comma separated list of attributes to sort on. The list is e
 
 The following attributes are supported:
 
+* `priority` - Sort by priority.
 * `creation` - Sort by creation date.
 * `completed` - Sort by completion date.
 * `importance` - Sort by [[importance]].
@@ -11,7 +12,7 @@ The following attributes are supported:
 * `text` - Sort by text
 * *tag* - Sort by tag value of the given tag. Todo items without such tag obtain the lowest sort order. A common usage is to specify `due` to sort by due date.
 
-Each item can optionally be prefixed with `asc:` and `desc:` to specify ascending or descending sort respectively. If not specified, ascending sort is assumed.
+Each attribute can optionally be prefixed with `asc:` and `desc:` to specify ascending or descending sort respectively. If not specified, ascending sort is assumed.
 
 ### Example
 
