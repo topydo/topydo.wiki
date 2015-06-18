@@ -27,3 +27,5 @@ inputs something funny.
 In order to achieve the long term vision of a perfect todo list, I need a solid
 foundation in a solid language. Hence the rewrite in Python, sprinkled with
 unit tests.
+
+[![Flattr this git repo](http://api.flattr.com/button/flattr-badge-large.png)](https://flattr.com/submit/auto?user_id=bram85&url=https://github.com/bram85/topydo&title=topydo&language=&tags=github&category=software) 
