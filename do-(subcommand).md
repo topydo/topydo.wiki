@@ -3,6 +3,11 @@ The `do` subcommand marks one or more todo items as complete.
 Synopsis:
 
     do [--date=<DATE>] [--force] [--strict] <NUMBER1> [<NUMBER2>...]
+    do [-x] -e <EXPRESSION>
+
+It is also possible to mark todo items as complete with an expression using the
+-e flag. Use -x to also process todo items that are normally invisible (with
+the [[ls|ls (subcommand)]] subcommand).
 
 In case a todo has [[dependencies|dep (subcommand)]], a question is asked whether the subitems should
 be marked as completed as well. When `--force` is given, no interaction is
