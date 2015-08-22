@@ -13,9 +13,9 @@ In case a todo has [[dependencies|dep (subcommand)]], a question is asked whethe
 be marked as completed as well. When `--force` is given, no interaction is
 required and the subitems are not marked completed.
 
-In case a completed todo is recurring, a new todo will be added to the list,
-while the corresponding todo item is marked as complete. The new date is calculated
-based on the todo item's due date. If the due date is in the past, today's date
+In case a completed todo is [[recurring|Recurrence]], a new todo will be added to the list,
+while the corresponding todo item is marked as complete. By default, the new date is calculated
+based on the completion date. If the due date is in the past, today's date
 is used to calculate the new recurrence date. Using `--strict` prevents this,
 then the actual due date of the todo item is used to calculate the new
 recurrence date. Note that a future due date is always used as such to
