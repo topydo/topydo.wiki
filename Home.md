@@ -26,6 +26,7 @@ topydo supports the following subcommands:
 * [[postpone|postpone (subcommand)]]
 * [[pri|pri (subcommand)]]
 * [[prompt|Prompt mode]]
+* [[revert|revert (subcommand)]]
 * [[sort|sort (subcommand)]]
 * [[tag|tag (subcommand)]]
 
