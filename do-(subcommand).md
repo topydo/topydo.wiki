@@ -5,7 +5,7 @@ Synopsis:
     do [--date=<DATE>] [--force] [--strict] <NUMBER1> [<NUMBER2>...]
     do [-x] -e <EXPRESSION>
 
-It is also possible to mark todo items as complete with an expression using the
+It is also possible to mark todo items as complete with an [[expression|Filter expressions]] using the
 -e flag. Use -x to also process todo items that are normally invisible (with
 the [[ls|ls (subcommand)]] subcommand).
 
