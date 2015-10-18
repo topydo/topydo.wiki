@@ -30,11 +30,13 @@ topydo supports the following subcommands:
 * [[sort|sort (subcommand)]]
 * [[tag|tag (subcommand)]]
 
+## Expressions
+* [[Filter expressions]]
+* [[Sort expressions]]
+
 ## Misc
 
 * [[Colors]]
-* [[Filter expressions]]
 * [[Importance]]
 * [[Recurrence]]
 * [[Relative dates]]
-* [[Sort expressions]]
