@@ -54,3 +54,22 @@ topydo understands the following operators:
 * `>=` - Greater than or equals to
 
 When using a shell (which is typically the case), please note that `!`, `<` and `>` have a special meaning (history expansion and redirections). Therefore you should put the arguments between single quotes (as shown above), or escape them: `\!`, `\<` and `\>`.
+
+Examples
+--------
+
+Show all todo items of the HomeImprovement project:
+
+    topydo ls +HomeImprovement
+
+Show all overdue todo items:
+
+    topydo ls due:<today
+
+Complete all todo items that are due today:
+
+    topydo do -e due:today
+
+Edit all todo items without a due date:
+
+    topydo edit -x -e -due:
