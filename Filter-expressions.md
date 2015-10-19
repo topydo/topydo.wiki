@@ -62,6 +62,10 @@ Show all todo items of the HomeImprovement project:
 
     topydo ls +HomeImprovement
 
+Show all todo items except items of the HomeImprovement project:
+
+    topydo ls -- -+HomeImprovement
+
 Show all overdue todo items:
 
     topydo ls due:<today
