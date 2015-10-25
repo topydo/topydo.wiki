@@ -1,6 +1,6 @@
 *Take note this subcommand is not yet released - in master branch since Oct 15 2015*
 
-Reverts the last command if backup was created.
+Reverts the last command.
 
 Synopsis:
 
