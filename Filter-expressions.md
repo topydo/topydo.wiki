@@ -55,7 +55,7 @@ topydo understands the following operators:
 
 When using a shell (which is typically the case), please note that `!`, `<` and `>` have a special meaning (history expansion and redirections). Therefore you should put the arguments between single quotes (as shown above), or escape them: `\!`, `\<` and `\>`. Escaping/quoting is not required in [[prompt|Prompt-mode]] mode.
 
-Filtering on priority (not yet released - in master branch since Sep 30 2015)
+Filtering on priority
 ---------------------
 
 It's possible to refine results based on priorities in similiar way as with numeric and date tags. All operators listed above are supported. For example to show all todo items with priority "A" enter:
@@ -88,11 +88,11 @@ Show all overdue todo items:
 
     topydo ls due:<today
 
-Show all todo items with priority greater than **D** *(not yet released)*:
+Show all todo items with priority greater than **D**:
 
     topydo ls (>D)
     
-Give priority **C** to all unprioritized todo items *(not yet released)*:
+Give priority **C** to all unprioritized todo items:
 
     topydo pri -e (<Z) C
     
